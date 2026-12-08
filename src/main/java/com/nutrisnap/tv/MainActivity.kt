@@ -15,7 +15,7 @@ import androidx.core.content.ContextCompat
 
 class MainActivity : AppCompatActivity() {
 
-    private val tvUrl = "https://TUO-LINK-CLOUDFLARE/tv.html"
+    private val tvUrl = "https://nutrisnap.samuel-lesti3.workers.dev/tv.html"
     private lateinit var webView: WebView
 
     @SuppressLint("SetJavaScriptEnabled")
